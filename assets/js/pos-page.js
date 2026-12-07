@@ -23,7 +23,7 @@ jQuery(document).ready(function($) {
 	 * Projektion davon, damit auf dem Tablet kein natives Dropdown nötig ist.
 	 */
 	function tableName($opt) {
-		return $.trim($opt.text().replace(/^[\u{1F534}\u{1F7E2}]\s*/u, ''));
+		return $opt.text().replace(/^[\u{1F534}\u{1F7E2}]\s*/u, '').trim();
 	}
 
 	function syncTableGrid() {

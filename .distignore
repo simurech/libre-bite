@@ -17,4 +17,5 @@ messages.mo
 languages/update-translations.py
 tests
 phpunit.xml.dist
+.phpunit.result.cache
 .phpcs.xml.dist

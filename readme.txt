@@ -6,7 +6,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 4.3.0
+Stable tag: 4.3.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -322,6 +322,10 @@ Yes. English is the source language, and the plugin ships with complete translat
 
 == Changelog ==
 
+= 4.3.1 =
+* Changed: Tested with WordPress 7.2.
+* Changed: Prepared the POS table selection for jQuery 4.
+
 = 4.3.0 =
 * Changed: The table plan shows a calculated state per table – free, reserved, ordered with waiting time, served but not yet paid – instead of the raw order status.
 * Changed: The table window offers add items, close table bill (in the POS), change table and left without paying; kitchen status changes stay on the Order Board.
@@ -401,10 +405,5 @@ Yes. English is the source language, and the plugin ships with complete translat
 * Fix: The floor plan status now respects the location restrictions of managers.
 * Changed: Minimum WordPress version corrected to 6.2, the minimum of WooCommerce 8.0; verified automatically together with PHP 7.4 compatibility.
 
-= 3.7.0 =
-* Changed: The secondary color is now used for headings and the line above the order total; very light colors fall back to dark grey so both stay visible.
-* Feature: The branding settings warn when the secondary color is too light, and the live preview shows where the color appears in the shop.
-
-
 = Older versions =
-* For the full changelog of versions before 3.7.0, see the release history: https://github.com/simurech/libre-bite/releases
+* For the full changelog of versions before 3.8.0, see the release history: https://github.com/simurech/libre-bite/releases
