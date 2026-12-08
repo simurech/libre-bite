@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/wp-org/banner-1544x500.png" alt="Libre Bite" width="100%">
+  <img src="assets/wp-org/banner-1544x500.png" alt="LibreBite" width="100%">
 </p>
 
-<h1 align="center">Libre Bite</h1>
+<h1 align="center">LibreBite</h1>
 
 <p align="center">
-  <strong>Die WooCommerce-Erweiterung für Restaurants, Take-Aways, Cafés und Bars.</strong>
+  <strong>The WooCommerce extension for restaurants, take-aways, cafés and bars.</strong>
 </p>
 
 <p align="center">
@@ -14,143 +14,143 @@
   <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-6.2%2B-21759b.svg" alt="WordPress 6.2+"></a>
   <a href="https://woocommerce.com/"><img src="https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg" alt="WooCommerce 8.0+"></a>
   <a href="https://php.net/"><img src="https://img.shields.io/badge/PHP-7.4%2B-8892be.svg" alt="PHP 7.4+"></a>
-  <a href="https://www.gnu.org/licenses/gpl-2.0.html"><img src="https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-green.svg" alt="Lizenz GPL-2.0-or-later"></a>
+  <a href="https://www.gnu.org/licenses/gpl-2.0.html"><img src="https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg" alt="License GPL-2.0-or-later"></a>
 </p>
 
 <p align="center">
   <a href="https://wordpress.org/plugins/libre-bite/">WordPress.org</a> ·
-  <a href="#funktionen">Funktionen</a> ·
+  <a href="#features">Features</a> ·
   <a href="#installation">Installation</a> ·
-  <a href="https://pulacha-labs.ch/">Pulacha Labs</a>
+  <a href="https://pulacha-labs.ch/en/plugins/librebite/">Plugin page</a>
 </p>
 
 ---
 
-Stressfreier Service, volle Teller, glückliche Gäste: Libre Bite ist das WooCommerce-Plugin für Restaurants, Take-Aways und Cafés, die ihre Bestellungen direkt und provisionsfrei abwickeln wollen. Deine Daten bleiben in deiner eigenen WordPress-Installation. Keine Plattformgebühren, kein Vendor-Lock-in.
+Stress-free service, full plates, happy guests: LibreBite is the WooCommerce plugin for restaurants, take-aways and cafés that want to handle their orders directly and commission-free. Your data stays in your own WordPress installation. No platform fees, no vendor lock-in.
 
-Vollständige Beschreibung, FAQ und Installation: **[Libre Bite auf WordPress.org](https://wordpress.org/plugins/libre-bite/)**.
+Full description, FAQ and installation: **[LibreBite on WordPress.org](https://wordpress.org/plugins/libre-bite/)** · Plugin page: **[pulacha-labs.ch](https://pulacha-labs.ch/en/plugins/librebite/)** (also [in German](https://pulacha-labs.ch/plugins/librebite/)).
 
 ## Screenshots
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/wp-org/screenshot-1.png" alt="Kanban-Bestellboard"></td>
-    <td width="50%"><img src="assets/wp-org/screenshot-2.png" alt="Kasse (POS)"></td>
+    <td width="50%"><img src="assets/wp-org/screenshot-1.png" alt="Kanban order board"></td>
+    <td width="50%"><img src="assets/wp-org/screenshot-2.png" alt="Point of sale (POS)"></td>
   </tr>
   <tr>
-    <td><sub><strong>Kanban-Bestellboard</strong> – Bestellungen in Echtzeit, Statuswechsel per Klick</sub></td>
-    <td><sub><strong>Kasse (POS)</strong> – für Laufkundschaft und Bestellungen an der Theke</sub></td>
+    <td><sub><strong>Kanban order board</strong> – real-time orders, status changes with one click</sub></td>
+    <td><sub><strong>Point of sale (POS)</strong> – for walk-in customers and counter orders</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/wp-org/screenshot-3.png" alt="Menü-Ansicht"></td>
-    <td><img src="assets/wp-org/screenshot-6.png" alt="Lieferung"></td>
+    <td><img src="assets/wp-org/screenshot-3.png" alt="Menu view"></td>
+    <td><img src="assets/wp-org/screenshot-6.png" alt="Delivery"></td>
   </tr>
   <tr>
-    <td><sub><strong>Menü-Ansicht</strong> (Pro) – Kategorien, Produktkarten und Popup für Varianten und Extras, unabhängig vom Theme</sub></td>
-    <td><sub><strong>Lieferung</strong> (Pro) – Liefergebiet, Gebühr, Gratis-Lieferung ab Betrag und Mindestbestellwert je Standort</sub></td>
+    <td><sub><strong>Menu view</strong> (Pro) – categories, product cards and a popup for variations and add-ons, independent of the theme</sub></td>
+    <td><sub><strong>Delivery</strong> (Pro) – delivery area, fee, free delivery above an amount and minimum order value per location</sub></td>
   </tr>
 </table>
 
-## Funktionen
+## Features
 
-**Kostenlos:**
-- Live-Kanban-Bestellboard (Küchenanzeige) mit Statuswechsel per Klick
-- Integrierte Kasse (POS) für Laufkundschaft
-- Standortverwaltung mit Adresse, Öffnungszeiten und Bestellrouting
-- Zeitslot-Bestellungen für die Abholung
-- Klassischer Checkout und WooCommerce-Checkout-Block (Standort, Zeit, Bestellart)
-- Statistik mit CSV-Export
-- Konfigurierbare Produktoptionen (Grössen, Saucen, Extras)
-- Schweizer 5-Rappen-Rundung
-- Sound-Benachrichtigung bei neuer Bestellung
+**Free:**
+- Live Kanban order board (kitchen display) with one-click status changes
+- Integrated point of sale (POS) for walk-in customers
+- Location management with address, opening hours and order routing
+- Time slot ordering for pickup
+- Classic checkout and the WooCommerce Checkout block (location, time, order type)
+- Statistics with CSV export
+- Configurable product options (sizes, sauces, extras)
+- Swiss 5-cent rounding
+- Sound notification for new orders
 
 **Pro:**
-- Reservierungen — 3-Schritte-Formular, automatische Freigabe, Tischzuweisung, eigenes Dashboard
-- Tischbestellung per QR-Code — Gäste bezahlen sofort online, Bezahlen am Schluss läuft über offene Tabs des Personals
-- Mehrere Standorte zentral aus einer WordPress-Installation
-- Stempelkarte mit automatisch generiertem Rabattgutschein
-- Aktionen (Mengenrabatt, BOGO, Warenkorbschwelle) & Ankündigungsleiste
-- Theme-unabhängige Menü-Ansicht (`[lbite_menu]`) mit Einstellungen für Darstellung, Spalten und Bildformat
-- Ernährungsform-Kennzeichnung, Filter sowie Nährwert- und Allergenangaben
-- Split-Payment und offene Tabs an der Kasse, inkl. Warnung bei doppeltem Tab und Abschluss «ohne Bezahlung gegangen»
-- Tischplan mit Tischzustand auf einen Blick (frei, reserviert, bestellt mit Wartezeit, serviert und unbezahlt), Tischfenster (Positionen hinzufügen, Tisch-Rechnung abschliessen, Tisch wechseln, Reservierungen, Kellnerruf erledigen), Bearbeitungsmodus für die Anordnung
-- Abholanzeige für einen Fernseher (Bestellnummern «in Zubereitung» / «abholbereit»)
-- Lieferung mit Liefergebiet, Gebühr und Mindestbestellwert
-- Kassenabschluss (X-/Z-Bericht) und Kellnerruf am QR-Tisch
-- Modifikator-Gruppen (Min/Max, inklusive Optionen)
-- WordPress-Abilities-API (ab WP 6.9) für KI-Assistenten und Automatisierung
-- SMS-Benachrichtigung bei Abholbereitschaft
-- Anpassbares Kanban-Board (eigene Spalten, Drag & Drop)
-- Trinkgeld-Auswahl und optimierter Checkout-Flow
+- Reservations — 3-step form, automatic confirmation, table assignment, dedicated dashboard
+- Table ordering via QR code — guests pay online right away; paying at the end runs through the staff's open tabs
+- Multiple locations managed centrally from one WordPress installation
+- Stamp card with an automatically generated discount coupon
+- Promotions (quantity discount, BOGO, cart threshold) & announcement bar
+- Theme-independent menu view (`[lbite_menu]`) with settings for layout, columns and image format
+- Dietary labels, filters, plus nutrition and allergen information
+- Split payment and open tabs at the POS, incl. a warning for duplicate tabs and closing a tab as "left without paying"
+- Table plan with table status at a glance (free, reserved, ordered with waiting time, served and unpaid), table window (add items, settle the table bill, move tables, reservations, resolve waiter calls), edit mode for the layout
+- Pickup display for a TV screen (order numbers "in preparation" / "ready for pickup")
+- Delivery with delivery area, fee and minimum order value
+- Cash register closing (X/Z report) and waiter call at the QR table
+- Modifier groups (min/max, included options)
+- WordPress Abilities API (WP 6.9+) for AI assistants and automation
+- SMS notification when an order is ready for pickup
+- Customizable Kanban board (own columns, drag & drop)
+- Tip selection and an optimized checkout flow
 
-→ Vollständige Feature-Liste mit Beschreibungen: [WordPress.org](https://wordpress.org/plugins/libre-bite/)
+→ Full feature list with descriptions: [WordPress.org](https://wordpress.org/plugins/libre-bite/)
 
-## Architektur
+## Architecture
 
-Libre Bite verwendet eine modulare, klassenbasierte Architektur. Jeder Funktionsbereich ist ein eigenes Modul, das basierend auf den Admin-Einstellungen bedingt geladen wird.
+LibreBite uses a modular, class-based architecture. Each functional area is its own module, loaded conditionally based on the admin settings.
 
 <details>
-<summary><strong>Verzeichnisstruktur</strong></summary>
+<summary><strong>Directory structure</strong></summary>
 
 ```
 libre-bite/
-├── libre-bite.php          # Plugin-Bootstrap, Freemius-Init
+├── libre-bite.php          # Plugin bootstrap, Freemius init
 ├── includes/
-│   ├── core/               # Installer, Loader, Feature-Toggles, Konstanten
-│   ├── admin/              # Admin-Menüs, Einstellungsseiten, Rollen
-│   └── modules/            # Funktionsmodule (Kanban, POS, Standorte, Checkout …)
+│   ├── core/               # Installer, loader, feature toggles, constants
+│   ├── admin/              # Admin menus, settings pages, roles
+│   └── modules/            # Feature modules (Kanban, POS, locations, checkout …)
 ├── templates/
-│   ├── admin/              # Admin-Views (Kanban, POS, Wizard, Settings, Support)
-│   ├── frontend/           # Menü-Ansicht, Reservierungsformular
-│   ├── emails/             # E-Mail-Vorlagen
-│   └── *.php               # Checkout- und Standort-Templates
+│   ├── admin/              # Admin views (Kanban, POS, wizard, settings, support)
+│   ├── frontend/           # Menu view, reservation form
+│   ├── emails/             # Email templates
+│   └── *.php               # Checkout and location templates
 ├── assets/
-│   ├── css/                # Admin- und Frontend-Stylesheets
-│   └── js/                 # Kanban, POS-Oberfläche, Checkout-Skripte
+│   ├── css/                # Admin and front-end stylesheets
+│   └── js/                 # Kanban, POS interface, checkout scripts
 └── vendor/
-    └── freemius/           # Freemius SDK (Lizenz- und Abonnementverwaltung)
+    └── freemius/           # Freemius SDK (license and subscription management)
 ```
 
 </details>
 
-## Systemanforderungen
+## Requirements
 
-| Komponente | Minimum | Empfohlen |
+| Component | Minimum | Recommended |
 |---|---|---|
-| WordPress | 6.2 | Aktuellste Version |
-| WooCommerce | 8.0 | Aktuellste Version |
+| WordPress | 6.2 | Latest version |
+| WooCommerce | 8.0 | Latest version |
 | PHP | 7.4 | 8.3+ |
 | MySQL | 5.6 | 8.0+ / MariaDB 10.4+ |
 
 ## Installation
 
-**Über WordPress.org (empfohlen):**
-1. Im WordPress-Dashboard zu **Plugins → Installieren** navigieren.
-2. Nach „Libre Bite" suchen und installieren.
+**From WordPress.org (recommended):**
+1. In the WordPress dashboard, go to **Plugins → Add New**.
+2. Search for "Libre Bite" and install it.
 
-**Manuelle Installation via GitHub:**
-1. Die neueste Release-`.zip` von der [Releases-Seite](https://github.com/simurech/libre-bite/releases) herunterladen.
-2. In WordPress zu **Plugins → Installieren → Plugin hochladen** navigieren.
+**Manual installation from GitHub:**
+1. Download the latest release `.zip` from the [releases page](https://github.com/simurech/libre-bite/releases).
+2. In WordPress, go to **Plugins → Add New → Upload Plugin**.
 
 > [!NOTE]
-> Dieses GitHub-Release enthält den vollständigen Code der Pro-Version. Pro-Funktionen
-> (Reservierungen, Tischbestellung, Aktionen, Stempelkarte u. a.) lassen sich damit 7 Tage im
-> Trial testen; danach ist für ihre weitere Nutzung eine kostenpflichtige Pro-Lizenz nötig. Ohne
-> Trial/Lizenz verhält sich diese Installation wie die kostenlose Version. Wer nur die kostenlose
-> Version braucht, installiert stattdessen über WordPress.org (siehe oben).
+> This GitHub release contains the complete code of the Pro version. Pro features
+> (reservations, table ordering, promotions, stamp card and more) can be tested in a 7-day
+> trial; after that, a paid Pro license is required to keep using them. Without a trial or
+> license, this installation behaves like the free version. If you only need the free version,
+> install it from WordPress.org instead (see above).
 
-**Nach der Aktivierung:**
-1. Sicherstellen, dass WooCommerce aktiv ist.
-2. Dem Einrichtungsassistenten folgen: Er prüft die Umgebung, lässt die benötigten Module wählen und geht anschliessend jedes eingeschaltete Modul einzeln durch, um dessen wichtigste Einstellungen abzufragen. Jeder Schritt lässt sich überspringen, und auf Wunsch legt er eine Beispielkarte an.
-3. Alternativ direkt im Admin-Menü zu **Libre Bite** navigieren und Standort(e) konfigurieren.
+**After activation:**
+1. Make sure WooCommerce is active.
+2. Follow the setup wizard: it checks your environment, lets you choose the modules you need and then walks through each enabled module to ask for its most important settings. Every step can be skipped, and it can create a sample menu for you.
+3. Alternatively, go straight to **Libre Bite** in the admin menu and configure your location(s).
 
 > [!TIP]
-> Der Assistent lässt sich jederzeit erneut öffnen, auch auf einem bereits eingerichteten Shop: Alle Felder sind mit den aktuellen Werten vorbelegt, blosses Durchklicken verändert nichts. Zugriff haben Administratoren, Manager und Shop-Manager — Kassenpersonal bewusst nicht.
+> The wizard can be reopened at any time, even on a shop that is already set up: all fields are prefilled with the current values, so simply clicking through changes nothing. Administrators, managers and shop managers have access — POS staff deliberately do not.
 
-**Farbschema:** Die Libre-Bite-Seiten folgen wahlweise der Systemeinstellung oder stehen fest auf hell beziehungsweise dunkel. Einstellbar unter **Libre Bite → Einstellungen → Branding** oder im WordPress-Profil. Die Wahl gilt pro Benutzer, damit Küchen-Tablet und Bürorechner sich unterscheiden dürfen.
+**Color scheme:** The LibreBite screens either follow the system setting or stay fixed on light or dark. You can set this under **Libre Bite → Settings → Branding** or in your WordPress profile. The choice is per user, so the kitchen tablet and the office computer can differ.
 
-## Lizenz
+## License
 
-**Libre Bite** steht unter der [GNU General Public License v2.0 oder später](https://www.gnu.org/licenses/gpl-2.0.html).
+**LibreBite** is licensed under the [GNU General Public License v2.0 or later](https://www.gnu.org/licenses/gpl-2.0.html).
 
-Entwickelt von [Pulacha Labs](https://pulacha-labs.ch/) · [@simurech](https://github.com/simurech)
+Developed by [Pulacha Labs](https://pulacha-labs.ch/en/) · [@simurech](https://github.com/simurech)
