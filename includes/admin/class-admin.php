@@ -2804,6 +2804,13 @@ class LBite_Admin {
 			return;
 		}
 
+		// Solange das Freemius-Opt-in offen ist, ersetzt das SDK das Plugin-Menü durch den
+		// Opt-in-Bildschirm und registriert die Unterseiten nicht – der Link zur
+		// Support-Seite liefe ins Leere.
+		if ( function_exists( 'lbite_freemius' ) && lbite_freemius()->is_activation_mode() ) {
+			return;
+		}
+
 		$support_settings = get_option( 'lbite_support_settings', array() );
 		$support_email    = isset( $support_settings['support_email'] ) ? $support_settings['support_email'] : get_option( 'admin_email' );
 		$support_phone    = isset( $support_settings['support_phone'] ) ? $support_settings['support_phone'] : '';

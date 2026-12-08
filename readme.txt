@@ -6,7 +6,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 4.3.1
+Stable tag: 4.3.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -322,6 +322,9 @@ Yes. English is the source language, and the plugin ships with complete translat
 
 == Changelog ==
 
+= 4.3.2 =
+* Fix: The Help button no longer links to an unavailable Support page before the Freemius opt-in.
+
 = 4.3.1 =
 * Changed: Tested with WordPress 7.2.
 * Changed: Prepared the POS table selection for jQuery 4.
@@ -400,10 +403,5 @@ Yes. English is the source language, and the plugin ships with complete translat
 * Feature: Delivery (Pro) – delivery area by postcode, delivery fee, free delivery threshold, minimum order value and lead time per location; address on the order board and delivery note.
 * Feature: Statistics show orders by fulfilment (pickup, delivery, at the table).
 
-= 3.8.0 =
-* Feature: Waiter call (Pro) – guests at a QR table can call the staff or request the bill; calls appear on the order board with sound and on the floor plan.
-* Fix: The floor plan status now respects the location restrictions of managers.
-* Changed: Minimum WordPress version corrected to 6.2, the minimum of WooCommerce 8.0; verified automatically together with PHP 7.4 compatibility.
-
 = Older versions =
-* For the full changelog of versions before 3.8.0, see the release history: https://github.com/simurech/libre-bite/releases
+* For the full changelog of versions before 3.9.0, see the release history: https://github.com/simurech/libre-bite/releases
