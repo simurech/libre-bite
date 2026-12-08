@@ -6,7 +6,7 @@ Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 4.3.2
+Stable tag: 4.3.3
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -322,6 +322,9 @@ Yes. English is the source language, and the plugin ships with complete translat
 
 == Changelog ==
 
+= 4.3.3 =
+* Changed: The plugin URI now points to the LibreBite page on pulacha-labs.ch.
+
 = 4.3.2 =
 * Fix: The Help button no longer links to an unavailable Support page before the Freemius opt-in.
 
@@ -399,9 +402,5 @@ Yes. English is the source language, and the plugin ships with complete translat
 * Feature: Cash report (Pro) – X report and numbered, unchangeable Z report per location with payment methods, VAT, tips, cancellations, expected and counted cash; print and CSV.
 * Fix: Uninstalling with data removal now deletes all plugin records, not just the first 500 per type.
 
-= 3.9.0 =
-* Feature: Delivery (Pro) – delivery area by postcode, delivery fee, free delivery threshold, minimum order value and lead time per location; address on the order board and delivery note.
-* Feature: Statistics show orders by fulfilment (pickup, delivery, at the table).
-
 = Older versions =
-* For the full changelog of versions before 3.9.0, see the release history: https://github.com/simurech/libre-bite/releases
+* For the full changelog of versions before 3.10.0, see the release history: https://github.com/simurech/libre-bite/releases
