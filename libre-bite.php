@@ -1,14 +1,14 @@
 <?php
 /**
  * Plugin Name:       Libre Bite
- * Plugin URI:        https://pulacha-labs.ch/plugins/librebite/
+ * Plugin URI:        https://pulacha-labs.ch/en/plugins/librebite/
  * Description:       Complete order and location management system for WooCommerce restaurants and food businesses.
  * Version:           4.3.3
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
  * Author:            Pulacha Labs
- * Author URI:        https://pulacha-labs.ch/
+ * Author URI:        https://pulacha-labs.ch/en/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       libre-bite
