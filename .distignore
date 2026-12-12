@@ -8,7 +8,7 @@ CLAUDE.md
 README.md
 plans
 node_modules
-assets/wp-org
+.wordpress-org
 build
 *.zip
 .DS_Store

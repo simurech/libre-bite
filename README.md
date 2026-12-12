@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/wp-org/banner-1544x500.png" alt="LibreBite" width="100%">
+  <img src=".wordpress-org/banner-1544x500.png" alt="LibreBite" width="100%">
 </p>
 
 <h1 align="center">LibreBite</h1>
@@ -34,16 +34,16 @@ Full description, FAQ and installation: **[LibreBite on WordPress.org](https://w
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/wp-org/screenshot-1.png" alt="Kanban order board"></td>
-    <td width="50%"><img src="assets/wp-org/screenshot-2.png" alt="Point of sale (POS)"></td>
+    <td width="50%"><img src=".wordpress-org/screenshot-1.png" alt="Kanban order board"></td>
+    <td width="50%"><img src=".wordpress-org/screenshot-2.png" alt="Point of sale (POS)"></td>
   </tr>
   <tr>
     <td><sub><strong>Kanban order board</strong> – real-time orders, status changes with one click</sub></td>
     <td><sub><strong>Point of sale (POS)</strong> – for walk-in customers and counter orders</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/wp-org/screenshot-3.png" alt="Menu view"></td>
-    <td><img src="assets/wp-org/screenshot-6.png" alt="Delivery"></td>
+    <td><img src=".wordpress-org/screenshot-3.png" alt="Menu view"></td>
+    <td><img src=".wordpress-org/screenshot-6.png" alt="Delivery"></td>
   </tr>
   <tr>
     <td><sub><strong>Menu view</strong> (Pro) – categories, product cards and a popup for variations and add-ons, independent of the theme</sub></td>
